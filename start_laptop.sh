@@ -2,45 +2,35 @@
 
 sudo -v
 
-run_script() {
-	echo "<--- Running $1... --->"
-	if bash "$1"; then
-		echo "<--- FINISHED $1. --->"
-	else
-		echo "<--- FAILED $1. Stopping. --->"
-		exit 1
-	fi
-}
-
 echo "<--- Starting installation... --->"
-git clone --recurse-submodules git@github.com:monoira/.dotfiles.git ~/.dotfiles || true
+git clone --recurse-submodules git@github.com:monoira/.dotfiles.git ~/.dotfiles
 
 # dependencies
 sudo dnf upgrade -y --refresh && flatpak update -y
 sudo dnf install -y stow git
 
 # change gnome settings via gsettings
-run_script ~/.dotfiles/install_scripts/set_gsettings.sh
+bash ~/.dotfiles/install_scripts/set_gsettings.sh
 
 # simple automated installations
-run_script ~/.dotfiles/install_scripts/packages.sh
-run_script ~/.dotfiles/install_scripts/packages_copr.sh
-run_script ~/.dotfiles/install_scripts/packages_flatpak.sh
+bash ~/.dotfiles/install_scripts/packages.sh
+bash ~/.dotfiles/install_scripts/packages_copr.sh
+bash ~/.dotfiles/install_scripts/packages_flatpak.sh
 
 # complicated automated installations
-run_script ~/.dotfiles/install_scripts/install_nerd_font.sh
-run_script ~/.dotfiles/install_scripts/install_docker.sh
-run_script ~/.dotfiles/install_scripts/install_nvm.sh
-run_script ~/.dotfiles/install_scripts/install_opencode.sh
-run_script ~/.dotfiles/install_scripts/install_cmus.sh
-run_script ~/.dotfiles/install_scripts/install_vimv.sh
-run_script ~/.dotfiles/install_scripts/install_vscode.sh
-run_script ~/.dotfiles/install_scripts/install_github_aws_and_pulumi.sh
-run_script ~/.dotfiles/install_scripts/install_obsidian_and_syncthing.sh
-run_script ~/.dotfiles/install_scripts/install_global_node_packages.sh
+bash ~/.dotfiles/install_scripts/install_nerd_font.sh
+bash ~/.dotfiles/install_scripts/install_docker.sh
+bash ~/.dotfiles/install_scripts/install_nvm.sh
+bash ~/.dotfiles/install_scripts/install_opencode.sh
+bash ~/.dotfiles/install_scripts/install_cmus.sh
+bash ~/.dotfiles/install_scripts/install_vimv.sh
+bash ~/.dotfiles/install_scripts/install_vscode.sh
+bash ~/.dotfiles/install_scripts/install_github_aws_and_pulumi.sh
+bash ~/.dotfiles/install_scripts/install_obsidian_and_syncthing.sh
+bash ~/.dotfiles/install_scripts/install_global_node_packages.sh
 
 # clone git repositories
-run_script ~/.dotfiles/install_scripts/dev-clone.sh
+bash ~/.dotfiles/install_scripts/dev-clone.sh
 
 # finish
 sudo dnf upgrade -y --refresh && flatpak update -y
