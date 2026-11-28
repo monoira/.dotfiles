@@ -2,6 +2,7 @@
 
 echo "<--- installing flatpak packages... --->"
 
+flatpak install -y --system flathub io.gitlab.metadatacleaner.metadatacleaner
 flatpak install -y --system flathub no.mifi.losslesscut
 flatpak install -y --system flathub org.kde.kdenlive
 
