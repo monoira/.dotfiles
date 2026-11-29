@@ -11,7 +11,6 @@
     - [setting up vscode and global settings.json and symlinking global AGENTS file](#setting-up-vscode-and-global-settingsjson-and-symlinking-global-agents-file)
   - [manual tasks](#manual-tasks)
   - [optional tips and commands you might want to consider](#optional-tips-and-commands-you-might-want-to-consider)
-    - [nvm - install and use LTS nodejs and npm](#nvm---install-and-use-lts-nodejs-and-npm)
     - [install LTS version of chosen dotnet version -- installs at the same location as Rider](#install-lts-version-of-chosen-dotnet-version----installs-at-the-same-location-as-rider)
     - [login locally in pulumi](#login-locally-in-pulumi)
     - [login with github cli](#login-with-github-cli)
@@ -38,7 +37,7 @@
 - Installs `dnf` and `flatpak` packages
 - Installs nerd font: `Hack Nerd Font`
 - Installs `lazygit`
-- Installs `nvm`
+- Installs `nvm` and Node.js LTS
 - Installs `act`
 - Installs `vimv`
 - Installs `docker` and `docker compose`
@@ -102,12 +101,6 @@ ln -sf "$HOME/.dotfiles/code/settings.json" "$HOME/.config/Code/User/settings.js
 - in Software, change gnome video player from `dnf` to `flatpak`, since flatpak version includes all codecs, free and proprietary
 
 ## optional tips and commands you might want to consider
-
-### nvm - install and use LTS nodejs and npm
-
-```bash
-nvm install --lts && nvm use --lts
-```
 
 ### install LTS version of chosen dotnet version -- installs at the same location as Rider
 

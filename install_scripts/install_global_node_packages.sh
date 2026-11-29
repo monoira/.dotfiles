@@ -1,7 +1,12 @@
 #!/usr/bin/env bash
 
+export NVM_DIR="$HOME/.nvm"
+# shellcheck source=/dev/null
+. "$NVM_DIR/nvm.sh"
+nvm use --lts
+
 echo "<--- installing oxfmt and oxlint... --->"
-sudo npm i -g oxlint oxfmt
+npm i -g oxlint oxfmt
 
 echo "<--- installing nestjs cli... --->"
-sudo npm i -g @nestjs/cli
+npm i -g @nestjs/cli
