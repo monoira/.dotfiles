@@ -24,7 +24,7 @@ sudo dnf install -y neovim
 # chromium - for testing outside of firefox
 sudo dnf install -y chromium
 
-# packages for CLI
+# cli packages
 sudo dnf install -y fzf
 sudo dnf install -y fd-find
 sudo dnf install -y ripgrep
@@ -36,6 +36,5 @@ sudo dnf install -y wl-clipboard # for Wayland
 # general packages
 sudo dnf install -y fastfetch
 sudo dnf install -y btop
-sudo dnf install -y cmatrix
 sudo dnf install -y qbittorrent
 sudo dnf install -y obs-studio
