@@ -20,6 +20,7 @@ bash ~/.dotfiles/install_scripts/packages_flatpak.sh
 # complicated automated installations
 bash ~/.dotfiles/install_scripts/install_nerd_font.sh
 bash ~/.dotfiles/install_scripts/install_docker.sh
+bash ~/.dotfiles/install_scripts/install_virtualbox.sh
 bash ~/.dotfiles/install_scripts/install_nvm.sh
 bash ~/.dotfiles/install_scripts/install_opencode.sh
 bash ~/.dotfiles/install_scripts/install_cmus.sh
